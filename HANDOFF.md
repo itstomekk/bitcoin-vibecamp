@@ -37,7 +37,17 @@
   value, write/read/delete round trip.
 - pages.dev copy sends `X-Robots-Tag: noindex` (`public/_headers`).
 
-## Domain cutover (needs Tomek's yes)
+## Domain cutover: DONE (proxy swap, 2026-12-03; re-verified 2026-12-06)
+
+- `public_html/bitcoinvibecamp/index.php` now proxies to `bitcoin-vibecamp.pages.dev` (POST/PUT bodies, x-api-key
+  forwarded; `x-robots-tag` skipped). Pre-check snapshots of `index.php`/`.htaccess`:
+  `../lovable-migration/export/bitcoin-vibecamp/originals/ops-*.snapshot-2026-11-29`.
+- 2026-12-06 checks: bitcoinvibe.camp serves the same build as pages.dev (`index-CFY4CfRa.js`), `/`, `/about`, `/x/`,
+  `/.well-known/nostr.json`, `/api/content` 200, no noindex header. Lovable waitlist 70 = D1 70 (latest 2026-10-25),
+  nothing to copy.
+- Left: unpublish the Lovable project after 2 weeks (not before 2026-12-17); `.htaccess` comment still says "Lovable".
+
+## Domain cutover options (historical)
 
 The domain's DNS is at Smarthost and `public_html/bitcoinvibecamp` also serves `/x/` (Olympics dashboard),
 `/.well-known/` (NIP-05), `robots.txt`, `index.md`, `about.md`. Two options:
