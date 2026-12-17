@@ -9,6 +9,7 @@ import { ticketsCopy, type TicketsCopy } from "@/data/tickets";
 import { whatIsItCopy, type WhatIsItCopy } from "@/data/whatisit";
 import { whyProsperaCopy, type WhyProsperaCopy } from "@/data/whyprospera";
 import { friendsCopy, type FriendsCopy } from "@/data/friends";
+import { testimonialsCopy, type TestimonialsCopy } from "@/data/testimonials";
 import { navCopy, type NavCopy } from "@/data/nav";
 import { footerCopy, type FooterCopy } from "@/data/footer";
 import { metaCopy, type MetaCopy } from "@/data/meta";
@@ -36,6 +37,7 @@ import { metaCopy, type MetaCopy } from "@/data/meta";
  *   home.whatisit    -> WhatIsItCopy      (src/data/whatisit.ts)
  *   home.whyprospera -> WhyProsperaCopy   (src/data/whyprospera.ts)
  *   home.friends     -> FriendsCopy       (src/data/friends.ts)
+ *   home.testimonials -> TestimonialsCopy (src/data/testimonials.ts)
  *   site.nav         -> NavCopy           (src/data/nav.ts)
  *   site.footer      -> FooterCopy        (src/data/footer.ts)
  *   site.meta        -> MetaCopy          (src/data/meta.ts)
@@ -52,6 +54,7 @@ export type SiteContent = {
   whatIsIt: WhatIsItCopy;
   whyProspera: WhyProsperaCopy;
   friends: FriendsCopy;
+  testimonials: TestimonialsCopy;
   nav: NavCopy;
   footer: FooterCopy;
   meta: MetaCopy;
@@ -68,6 +71,7 @@ const DEFAULTS: SiteContent = {
   whatIsIt: whatIsItCopy,
   whyProspera: whyProsperaCopy,
   friends: friendsCopy,
+  testimonials: testimonialsCopy,
   nav: navCopy,
   footer: footerCopy,
   meta: metaCopy,
@@ -126,6 +130,7 @@ export const SiteContentProvider = ({ children }: { children: ReactNode }) => {
       whatIsIt: mergeContent(whatIsItCopy, get("home.whatisit")),
       whyProspera: mergeContent(whyProsperaCopy, get("home.whyprospera")),
       friends: mergeContent(friendsCopy, get("home.friends")),
+      testimonials: mergeContent(testimonialsCopy, get("home.testimonials")),
       nav: mergeContent(navCopy, get("site.nav")),
       footer: mergeContent(footerCopy, get("site.footer")),
       meta: mergeContent(metaCopy, get("site.meta")),

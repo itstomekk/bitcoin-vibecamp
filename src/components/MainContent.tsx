@@ -12,6 +12,7 @@ import WhyProspera from "@/components/WhyProspera";
 import TicketsBanner from "@/components/TicketsBanner";
 import FAQ from "@/components/FAQ";
 import Friends from "@/components/Friends";
+import Testimonials from "@/components/Testimonials";
 import Footer from "@/components/Footer";
 
 const MainContent = () => (
@@ -26,7 +27,9 @@ const MainContent = () => (
       <ScrollingHeader text="   PLAN   " />
       <TicketsBanner />
       <WhyProspera />
-      <ScrollingHeader text="   FRIENDS   " direction="right" />
+      <ScrollingHeader text="   VIBES   " direction="right" />
+      <Testimonials />
+      <ScrollingHeader text="   FRIENDS   " />
       <Friends />
       <ScrollingHeader text="   VIBE → ITERATE → SHIP ⛵   " direction="right" />
       <FAQ />
