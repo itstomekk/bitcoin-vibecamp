@@ -15,6 +15,7 @@ import { ticketsCopy } from "../src/data/tickets";
 import { whatIsItCopy } from "../src/data/whatisit";
 import { whyProsperaCopy } from "../src/data/whyprospera";
 import { friendsCopy } from "../src/data/friends";
+import { testimonialsCopy } from "../src/data/testimonials";
 import { navCopy } from "../src/data/nav";
 import { footerCopy } from "../src/data/footer";
 import { metaCopy } from "../src/data/meta";
@@ -30,6 +31,7 @@ const defaults = {
   "home.whatisit": whatIsItCopy,
   "home.whyprospera": whyProsperaCopy,
   "home.friends": friendsCopy,
+  "home.testimonials": testimonialsCopy,
   "site.nav": navCopy,
   "site.footer": footerCopy,
   "site.meta": metaCopy,

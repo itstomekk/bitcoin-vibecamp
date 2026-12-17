@@ -23,6 +23,7 @@ const SCHEMA: Record<string, { shape: 'object' | 'array of { q, a }'; describes:
   'home.tickets': { shape: 'object', describes: 'Tickets section and the invite-a-friend form labels.' },
   'home.whatisit': { shape: 'object', describes: "'What is Vibecamp' section text and facts." },
   'home.whyprospera': { shape: 'object', describes: 'Location section text, links and cards.' },
+  'home.testimonials': { shape: 'object', describes: 'Testimonials section: { sectionLabel, headingLead, headingHighlight, headingEmoji, intro, items: [{ quote, name, role }] }.' },
   'home.friends': { shape: 'object', describes: 'Friends section text and links (logos are code assets).' },
   'site.nav': { shape: 'object', describes: 'Navbar: logoAlt and items [{ label, id }].' },
   'site.footer': { shape: 'object', describes: 'Footer text and links.' },
