@@ -1,5 +1,18 @@
 import { useSiteContent } from "@/hooks/useSiteContent";
 import SectionLabel from "./SectionLabel";
+import type { Testimonial } from "@/data/testimonials";
+
+const Caption = ({ t, className }: { t: Testimonial; className: string }) => (
+  <figcaption className={`${className} flex items-center gap-3`}>
+    {t.photo && (
+      <img src={t.photo} alt={t.name} width={48} height={48} loading="lazy" className="h-12 w-12 rounded-full object-cover" />
+    )}
+    <span className="font-display font-bold text-vibe">
+      {t.name}
+      {t.role && <span className="block text-xs font-mono font-normal text-muted-foreground mt-1">{t.role}</span>}
+    </span>
+  </figcaption>
+);
 
 /**
  * Testimonials section: quotes from v0.1 participants.
@@ -25,10 +38,7 @@ const Testimonials = () => {
         <div className="grid sm:grid-cols-2 gap-4">
           <figure className="sm:col-span-2 border border-border bg-card p-8 hover:border-vibe/40 transition-colors breathe-hover">
             <blockquote className="font-body text-foreground leading-relaxed text-base">“{lead.quote}”</blockquote>
-            <figcaption className="mt-5 font-display font-bold text-vibe">
-              {lead.name}
-              {lead.role && <span className="block text-xs font-mono font-normal text-muted-foreground mt-1">{lead.role}</span>}
-            </figcaption>
+            <Caption t={lead} className="mt-5" />
           </figure>
 
           {rest.map((t) => (
@@ -37,10 +47,7 @@ const Testimonials = () => {
               className="border border-border bg-card p-6 hover:border-vibe/40 transition-colors breathe-hover flex flex-col justify-between"
             >
               <blockquote className="font-body text-foreground leading-relaxed text-sm">“{t.quote}”</blockquote>
-              <figcaption className="mt-4 font-display font-bold text-vibe">
-                {t.name}
-                {t.role && <span className="block text-xs font-mono font-normal text-muted-foreground mt-1">{t.role}</span>}
-              </figcaption>
+              <Caption t={t} className="mt-4" />
             </figure>
           ))}
         </div>

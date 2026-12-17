@@ -5,7 +5,8 @@
  * Source: replies to a Telegram DM ask sent 2026-12-09 that said the words would go on the
  * Bitcoin District and Vibecamp websites, with a pseudonym option. Records and consent
  * evidence: Hermes/campaigns/vibecamp-bitchill-testimonials/vibecamp-testimonials-2026-12-16.md
- * Only typos were fixed; wording is the participant's own.
+ * Only typos were fixed; wording is the participant's own. Names shown with Tomek's OK 2026-12-16.
+ * Maria's photo is her own Vibecamp catalogue profile picture.
  */
 
 export type Testimonial = {
@@ -15,6 +16,8 @@ export type Testimonial = {
   name: string;
   /** Optional small line under the name. */
   role: string;
+  /** Optional avatar path under /public. */
+  photo?: string;
 };
 
 export type TestimonialsCopy = {
@@ -38,6 +41,7 @@ export const testimonialsCopy: TestimonialsCopy = {
         "Tomek, thank you for putting together such a thoughtful and welcoming Vibecamp. I came in knowing nothing about Nostr and left having actually shipped a working game with real Nostr login and a live leaderboard, which taught me more about decentralized identity and relays than any article could have. I also really enjoyed and learned a lot about AI. The Vibecamp gave me practical, hands-on ways to think about applying AI in my own work that I hadn't considered before. I went on to set up with friends a course we called “AI for Small Business Owners in Roatán”. Between the lessons and the hackathon build, I'm walking away with real projects, new technical confidence, and a much better sense of how AI, bitcoin and decentralization fit into what I do.",
       name: "Maria Freitas PhD",
       role: "Vibecamp v0.1",
+      photo: "/testimonials/maria-freitas.jpg",
     },
     {
       quote:
@@ -60,13 +64,13 @@ export const testimonialsCopy: TestimonialsCopy = {
     {
       quote:
         "Attending the Vibecamp opened my eyes to what is possible with AI. I loved how easily things were explained, the energy of participants and that we could have built projects and pitch them. I loved the games that everybody built and that we had a chance to try them all. It was very educational and a great networking experience for bitcoiners. Happy to join the next edition 😉",
-      name: "Dusan",
+      name: "Dusan Matuska",
       role: "Vibecamp v0.1",
     },
     {
       quote:
         "It was a great experience. I loved being able to design and create my own game. Since then, I've been able to use my agent on a daily basis to help me create other stuff, including bitcoin games for educational purposes.",
-      name: "La Bitcoin Mami",
+      name: "Ariana Dixon",
       role: "Vibecamp v0.1",
     },
     {
